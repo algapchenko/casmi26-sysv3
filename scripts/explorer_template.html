@@ -1,0 +1,304 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'none'; script-src 'unsafe-inline'; style-src 'unsafe-inline'">
+<meta name="referrer" content="no-referrer">
+<title>Fragment 245 · CASMI 2022 compound 125</title>
+<style>
+:root {
+  --ink:#142f3e;--muted:#4b6170;--faint:#a5b4bc;--line:#dbe4e6;
+  --sea:#00756b;--mint:#9ae6d5;--rust:#bb451a;--pale:#eaf6f3;
+}
+* {box-sizing:border-box}
+body {margin:0;color:var(--ink);font:16px/1.48 -apple-system,BlinkMacSystemFont,"Segoe UI",Arial,sans-serif;
+  background:#fff;font-variant-numeric:tabular-nums}
+main {max-width:1160px;margin:auto;padding:30px 42px 25px}
+header {display:flex;justify-content:space-between;align-items:baseline;color:var(--muted)}
+header b {letter-spacing:.065em;text-transform:uppercase;font-size:13px;color:var(--sea)}
+header span {font-size:14px}
+h1,h2,p {margin:0}
+h1 {font-size:clamp(28px,4vw,42px);line-height:1.16;letter-spacing:-.036em;margin:12px 0 8px;text-wrap:balance}
+h2 {font-size:21px;line-height:1.3;letter-spacing:-.02em}
+p {color:var(--muted)}
+a {color:var(--sea);text-underline-offset:3px}
+svg {display:block;width:100%;height:auto;overflow:visible}
+svg text {fill:var(--muted);font-size:15px}
+svg .label {font-weight:650;fill:var(--ink);font-size:16px}
+svg .focus {fill:var(--rust)}
+#controls {display:grid;grid-template-columns:154px minmax(0,1fr) max-content;gap:26px;
+  align-items:center;border-block:1px solid var(--line);margin:23px 0 24px;padding:17px 0}
+#cap {display:block;line-height:1.1}
+#cap output {font-size:37px;letter-spacing:-.04em;font-weight:700;color:var(--sea)}
+#cap span {color:var(--muted);font-size:18px}
+#cap label {display:block;margin:4px 0;font-size:14px;color:var(--muted)}
+input {accent-color:var(--sea);width:100%;height:28px;display:block;margin:0;padding:0;cursor:ew-resize}
+#ticks {display:flex;justify-content:space-between;font-size:13px;color:var(--muted);padding:0 2px}
+#jumps {display:flex;justify-content:flex-end;flex-wrap:wrap;gap:7px}
+button {border:1px solid #b7c8ca;border-radius:6px;min-height:38px;padding:6px 12px;
+  font:inherit;font-weight:600;cursor:pointer;background:white;color:var(--ink)}
+button[aria-pressed=true] {background:var(--sea);border-color:var(--sea);color:white}
+button:hover:not(:disabled):not([aria-pressed=true]) {background:var(--pale);border-color:var(--sea)}
+button:disabled {color:#73848c;opacity:.65;cursor:default}
+button:focus-visible,input:focus-visible,svg[tabindex]:focus-visible {outline:3px solid #247aa8;outline-offset:3px}
+#panels {display:grid;grid-template-columns:37% 1fr;gap:30px}
+#left {padding-right:25px;border-right:1px solid var(--line)}
+#left p {font-size:15px}
+#chem {max-height:300px;margin:12px auto}
+#chem .cut {stroke:var(--rust);stroke-linecap:round;stroke-width:6}
+#detail {min-height:64px;color:var(--ink);padding:11px 14px;background:#f3f7f7;border-radius:5px;font-size:15px}
+#detail strong {color:var(--rust)}
+#legend {display:flex;gap:14px;flex-wrap:wrap;padding-top:7px;font-size:14px;color:var(--muted)}
+#legend span {display:flex;align-items:center;gap:6px}
+#legend i {display:block;width:11px;height:11px;border-radius:50%}
+#spectrum {margin:5px 0 4px;cursor:crosshair;touch-action:pan-y}
+#plot {cursor:ew-resize;touch-action:pan-y}
+#readout {font-size:14px;min-height:24px;color:var(--muted)}
+#lower {display:flex;align-items:baseline;gap:10px;margin-top:16px;justify-content:space-between}
+#lower strong {color:var(--sea);font-size:21px}
+#step {display:flex;gap:8px;align-items:center;justify-content:space-between;margin-top:6px}
+#step button {min-height:34px;font-size:14px;white-space:nowrap}
+#step span {font-size:14px;color:var(--muted);text-align:center}
+footer {margin-top:24px;display:grid;grid-template-columns:1.4fr 1fr;gap:26px;
+  border-top:1px solid var(--line);padding-top:16px;font-size:14px}
+@media (max-width:960px) {
+ main {padding:24px 24px}
+ #controls {grid-template-columns:135px minmax(0,1fr);gap:10px}
+ #jumps {grid-column:span 2;justify-content:center}
+ #panels {gap:18px}
+ #left {padding-right:15px}
+ #step span {display:none}
+}
+@media (max-width:730px) {
+ main {padding:19px 16px}
+ header {align-items:start;gap:8px;flex-direction:column}
+ header span {font-size:13px}
+ #controls {grid-template-columns:113px 1fr;margin:18px 0}
+ #jumps {justify-content:space-between;gap:4px}
+ button {padding:5px 8px}
+ #panels,footer {grid-template-columns:1fr}
+ #left {padding:0 0 15px;border-right:none;border-bottom:1px solid var(--line)}
+ #chem {max-height:218px}
+ #legend {font-size:13px;gap:12px}
+ #lower {margin-top:12px}
+ h2,#lower strong {font-size:19px}
+ svg text {font-size:19px}
+ svg .label {font-size:21px}
+ #readout {min-height:39px}
+ footer {gap:10px}
+}
+</style>
+</head>
+<body>
+<main>
+<header><b>CASMI 2022 · Compound 125</b><span>C₃₆H₄₂O₈ &nbsp; · &nbsp; [M + NH₄]⁺ &nbsp; · &nbsp; precursor m/z 620.3208</span></header>
+<h1>Which peaks can this molecule explain?</h1>
+<p>Move the fragment limit. The molecule shows the last fragment added. The spectrum counts all matches up to that point.</p>
+<section id="controls" aria-label="Fragment controls">
+  <div id="cap"><output id="number" for="slider">245</output> <span>/ 320</span><label for="slider">Fragment limit</label></div>
+  <div><input id="slider" type="range" min="1" max="320" step="1" value="245">
+    <div id="ticks" aria-hidden="true"><span>1</span><span>80</span><span>160</span><span>240</span><span>320</span></div>
+  </div>
+  <div id="jumps" role="group" aria-label="Jump to a fragment">
+    <button data-k="1">1</button><button data-k="160">160</button><button data-k="244">244</button>
+    <button data-k="245">245</button><button data-k="273">273</button><button data-k="320">320</button>
+  </div>
+</section>
+<div id="panels">
+<section id="left">
+  <h2 id="frag">Fragment 245</h2>
+  <p id="cuts"></p>
+  <svg id="chem" viewBox="0 0 600 520" role="img" aria-labelledby="frag cuts">
+    <g id="highlight" fill="#9ae6d5" stroke="#9ae6d5" stroke-width="16" stroke-linecap="round"></g>
+    <g><!-- MOLECULE --></g>
+    <g id="breaks"></g>
+  </svg>
+  <p id="detail" aria-live="polite"></p>
+</section>
+<section>
+  <h2>Measured spectrum</h2>
+  <div id="legend">
+    <span><i style="background:var(--rust)"></i>New match</span>
+    <span><i style="background:var(--sea)"></i>Earlier match</span>
+    <span><i style="background:var(--faint)"></i>Unmatched</span>
+  </div>
+  <svg id="spectrum" viewBox="0 0 612 172" role="img" aria-label="64 measured peaks coloured by possible mass matches"></svg>
+  <div id="readout">Select a coloured peak to find the first fragment that can match it.</div>
+  <div id="lower"><h2>Peaks in reach</h2><strong id="fraction" aria-live="polite"></strong></div>
+  <svg id="plot" viewBox="0 0 612 131" role="img" aria-label="Number of reachable peaks as the fragment limit increases"></svg>
+  <div id="step"><button id="prev">← Previous match</button><span>Jump to a change</span><button id="next">Next match →</button></div>
+</section>
+</div>
+<p style="padding-top:18px"><b style="color:var(--ink)">A check using hindsight.</b> All 38 extra peaks first matched within 29 entries, from 245 to 273. Keeping 1–131 plus 245–273 gave the same 39 possible matches in 160 slots. This check uses the known structure and measures coverage only.</p>
+<footer>
+  <p>The highlight shows retained atoms. Orange strokes cross the cut bonds. Peaks are measured heights at adjusted m/z. A mass match is a possible explanation. It cannot identify the ion on its own.</p>
+  <p>Structure and spectrum adapted from <a href="https://doi.org/10.5281/zenodo.8151490">Goldman et al., MIST-CF</a> under <a href="https://creativecommons.org/licenses/by/4.0/">CC BY 4.0</a>. Top 64 peaks, normalized intensities and a −0.00050 m/z adjustment.</p>
+</footer>
+</main>
+<script>
+"use strict";
+const data = /* DATA */;
+const get = id => document.getElementById(id);
+const {fragments, edges, points, mz, first, height, count} = data;
+const jumps = Array.from(document.querySelectorAll("[data-k]"));
+const changes = [...new Set(first.filter(k => k > 0))].sort((a,b) => a-b);
+const guide = "Select a coloured peak to find the first fragment that can match it.";
+const xMass = m => 14+(m-50)*565/250;
+const xLimit = k => 30+k*562/320;
+const yCount = n => 99-n*1.95;
+function node(tag, props, parent, value) {
+  const item = document.createElementNS("http://www.w3.org/2000/svg",tag);
+  for(const [key,val] of Object.entries(props)) item.setAttribute(key,val);
+  if(value!==undefined) item.textContent=value;
+  parent.appendChild(item);
+  return item;
+}
+function line(where,x1,y1,x2,y2,stroke="var(--line)",width=1.5) {
+  return node("line",{x1,y1,x2,y2,stroke,"stroke-width":width},where);
+}
+function label(where,x,y,value,anchor="middle",cls="") {
+  return node("text",{x,y,"text-anchor":anchor,class:cls},where,value);
+}
+function pos(e) {
+  const p = new DOMPoint(e.clientX,e.clientY);
+  return p.matrixTransform(e.currentTarget.getScreenCTM().inverse());
+}
+
+const spectrum=get("spectrum"), plot=get("plot");
+line(spectrum,12,134,588,134,"#9eb1b9");
+for(let m=50;m<=300;m+=50) label(spectrum,xMass(m),156,m);
+label(spectrum,608,20,"m/z","end");
+const bars=mz.map((m,i)=>line(spectrum,xMass(m),134,xMass(m),134-height[i]*107,"var(--faint)",2.6));
+for(const [i,t] of first.entries()) {
+  if(t===5) label(spectrum,xMass(mz[i])+9,27,mz[i].toFixed(3),"start","label");
+  if(t===245) {
+    const x=xMass(mz[i]);
+    line(spectrum,x-6,68,x,130-height[i]*107,"var(--muted)",1.4);
+    label(spectrum,x-8,58,mz[i].toFixed(3),"end","label");
+  }
+}
+const probe=line(spectrum,0,20,0,134,"var(--ink)",1);
+probe.setAttribute("visibility","hidden");
+probe.setAttribute("stroke-dasharray","3 4");
+
+for(const n of [0,20,40]){
+  const y=yCount(n);
+  line(plot,30,y,592,y);
+  label(plot,24,y+5,n,"end");
+}
+for(const k of [1,80,160,240,320]) label(plot,xLimit(k),123,k);
+let curve="M "+xLimit(0)+" "+yCount(0);
+for(const [j,n] of count.entries()) curve+=" H"+xLimit(j+1)+" V"+yCount(n);
+const shape={d:curve,fill:"none","stroke-width":3,"stroke-linejoin":"round"};
+node("path",{...shape,stroke:"#bdcbd0"},plot);
+const clip=node("clipPath",{id:"progress"},node("defs",{},plot));
+const rect=node("rect",{x:22,y:2,height:102,width:440},clip);
+node("path",{...shape,stroke:"var(--sea)","clip-path":"url(#progress)"},plot);
+const flag=line(plot,0,12,0,99,"var(--rust)",1.5);
+flag.setAttribute("stroke-dasharray","3 3");
+const dot=node("circle",{r:5.7,fill:"var(--rust)",stroke:"#fff","stroke-width":1.5},plot);
+const pointer=label(plot,0,35,"245","end","label focus");
+
+function molecule(k){
+  const keep=new Set(fragments[k-1]), mark=get("highlight"), cuts=get("breaks");
+  mark.replaceChildren();cuts.replaceChildren();
+  for(const i of keep){
+    const [cx,cy]=points[i];
+    node("circle",{cx,cy,r:3.2},mark);
+  }
+  let broken=0;
+  for(const [a,b] of edges){
+    const [x0,y0]=points[a], [x1,y1]=points[b];
+    if(keep.has(a)&&keep.has(b)) {
+      line(mark,x0,y0,x1,y1,"var(--mint)",17);
+    } else if(keep.has(a)!==keep.has(b)) {
+      const x=(x0+x1)/2,y=(y0+y1)/2;
+      const scale=16/Math.hypot(x0-x1,y0-y1);
+      const dx=(y0-y1)*scale,dy=(x1-x0)*scale;
+      line(cuts,x-dx,y-dy,x+dx,y+dy,"white",10);
+      line(cuts,x-dx,y-dy,x+dx,y+dy,"var(--rust)",6).setAttribute("class","cut");
+      broken++;
+    }
+  }
+  get("frag").textContent= k===1 ? "Intact molecule" : "Fragment "+k;
+  const cutText = broken===1 ? "1 cut" : broken+" cuts";
+  get("cuts").textContent=cutText+" · "+keep.size+" of "+points.length+" heavy atoms retained";
+}
+
+let current=245;
+function setLimit(k) {
+  current=Math.max(1,Math.min(fragments.length,Math.round(k)));
+  const num=count[current-1], x=xLimit(current),y=yCount(num);
+  get("slider").value=current;
+  get("number").value=current;
+  get("fraction").textContent=num+" / "+mz.length;
+  get("slider").setAttribute("aria-valuetext",current+" fragments, "+num+" peaks in reach");
+  for(const btn of jumps)btn.setAttribute("aria-pressed",Number(btn.dataset.k)===current);
+  molecule(current);
+  const added=[];
+  for(const [i,t] of first.entries()) {
+    const now=t===current, before=t>0&&t<current;
+    bars[i].setAttribute("stroke",now?"var(--rust)":before?"var(--sea)":"var(--faint)");
+    bars[i].setAttribute("stroke-width",now?4.7:before?3.2:2.5);
+    if(now)added.push(mz[i].toFixed(4));
+  }
+  for(const attr of ["x1","x2"])flag.setAttribute(attr,x);
+  rect.setAttribute("width",x-21);
+  dot.setAttribute("cx",x);dot.setAttribute("cy",y);
+  pointer.setAttribute("x",x>450?x-9:x+9);
+  pointer.setAttribute("text-anchor",x>450?"end":"start");
+  pointer.setAttribute("y",num<25?42:74);pointer.textContent=current;
+  get("prev").disabled=current<=changes[0];
+  get("next").disabled=current>=changes[changes.length-1];
+  const msg=get("detail");
+  msg.replaceChildren();
+  if(added.length>0){
+    const lead=document.createElement("strong");
+    lead.textContent=added.length===1?"One new match":"Added "+added.length+" matches";
+    msg.appendChild(lead);
+    msg.append(document.createElement("br"),"m/z "+added.join(" · "));
+  }else if (current>=273) {
+    msg.textContent="The last new match appeared at 273. The remaining 25 peaks are still out of reach at 320.";
+  }else{
+    msg.textContent="No new peak at this step. The next match appears at fragment "+changes.find(v=>v>current)+".";
+  }
+  probe.setAttribute("visibility","hidden");
+  get("readout").textContent=guide;
+}
+
+get("slider").addEventListener("input",e=>setLimit(+e.target.value));
+for(const btn of jumps) btn.addEventListener("click",()=>setLimit(+btn.dataset.k));
+get("prev").addEventListener("click",()=>setLimit(changes.filter(k=>k<current).pop() || 1));
+get("next").addEventListener("click",()=>setLimit(changes.find(k=>k>current) || 320));
+plot.addEventListener("click", e=>setLimit((pos(e).x-30)*320/562));
+
+function nearest(e, matched){
+  const {x}=pos(e);
+  let min=Infinity, id=0;
+  for(const [i,m] of mz.entries()) {
+    if(matched&&first[i]===0)continue;
+    const dist=Math.abs(x-xMass(m));
+    if(dist<min){min=dist;id=i;}
+  }
+  return {id,min};
+}
+function inspect(i) {
+  for(const a of ["x1","x2"])probe.setAttribute(a,xMass(mz[i]));
+  probe.setAttribute("visibility","visible");
+  get("readout").textContent="m/z "+mz[i].toFixed(4)+" · "+
+    (first[i]?"First match at fragment "+first[i]:"No match within 320 fragments");
+}
+spectrum.addEventListener("pointermove",e=>inspect(nearest(e,false).id));
+spectrum.addEventListener("pointerleave",()=>{
+  probe.setAttribute("visibility","hidden");get("readout").textContent=guide;
+});
+spectrum.addEventListener("click",e=>{
+  const best=nearest(e,true),i=best.min<=4?best.id:nearest(e,false).id;
+  if(first[i])setLimit(first[i]);
+  inspect(i);
+});
+setLimit(current);
+</script>
+</body>
+</html>

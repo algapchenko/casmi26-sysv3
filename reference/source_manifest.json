@@ -1,0 +1,17 @@
+{
+  "modules_sha256": {
+    "kaggle_modcos.py": "f3477e45f953229a9edb2f6d274d0d0877f3925b1e4ff516630fb309dc0946a0",
+    "model_atomdist_afwd.py": "8fd3a8b6366654cd14222221138ff3ae9f60ff9e85d844dfe34b00407d93506d",
+    "model_atomdist_cross.py": "23a33ad0cf53a051508cb6034eaf14f2e6841931f6e90146c79eb8a5a0071af8",
+    "model_atomdist_dualinv.py": "f7a099e0f4789a7ee68ceef8adee67c644a95b9052193d5ff77a979b9097d459",
+    "model_phys_kan.py": "7677365ab2061d9f6e6ed2e17f2982c768702ca72e4ef5678a5586a7d0fb3c1d",
+    "model_sfgi.py": "200e2c9316338484c055deecb1cadecbc798eb84e86408564008262b9c08a5a3",
+    "model_subform_adc.py": "9f4b5a95f3ba5cd035f47b67e73eb8f00214d7e55a30cd8e540d75bf93ed321c",
+    "model_subform_peakinv.py": "8a47fb65387ec090bf791fb18c6ec4aebaf0516848614ddcf6a150f307aa9138",
+    "run_sysv3_v13_sub.py": "a5665b3e2320d3a3331b51bf60a0caf278fdd7be7425ed5c084f0487256cd647",
+    "stage1_fullwin_sysv3.py": "16d46a8c439216f9462ad8d30cf0c7f44d754f53b99dd068dd604f44b8bf6be7",
+    "sysv3_v13_models.py": "c82d25dfd376514dc9dd50f6a27e4e1ccb46311f03e1561c588d86165fc54fb3",
+    "val_suite_v6.py": "749813ab7a23d56dbfc9d6c5e8efff0f62446d15cadaa27ee1516bc52731e94d"
+  },
+  "notebook_sha256": "cc21567536b1642d386fde42f469c0df10b0de083436546708bde416e15e0199"
+}
